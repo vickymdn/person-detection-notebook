@@ -1,0 +1,10 @@
+# YOLOv8 Dataset Configuration
+# Update the following paths after placing your dataset correctly
+
+train: Dataset/images/train
+val: Dataset/images/val
+
+test: Dataset/images/test  # Optional
+
+names:
+  0: person

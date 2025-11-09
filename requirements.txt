@@ -1,0 +1,11 @@
+albumentations
+google
+ipython
+jupyterlab
+matplotlib
+numpy
+opencv-python
+random
+scikit-learn
+ultralytics
+zipfile
